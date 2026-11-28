@@ -38,10 +38,14 @@
     "checked_at": "2026-11-27T18:49:00Z"
   },
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b09d7b5f4e40b1063021e28",
-    "scheduled_at": "2026-11-28T17:00:00Z"
+    "scheduled_at": "2026-11-28T17:00:00Z",
+    "id": "PKazTHO61EA",
+    "checked_at": "2026-11-28T17:06:25Z",
+    "url": "https://youtube.com/shorts/PKazTHO61EA",
+    "studio": "https://studio.youtube.com/video/PKazTHO61EA/edit"
   },
   "facebook": {
     "post_id": "1485888277076267",
