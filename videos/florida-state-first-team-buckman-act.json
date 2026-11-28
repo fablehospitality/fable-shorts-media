@@ -37,9 +37,26 @@
   "angle": "How the rivalry began: FSC's 1904 team, the 1905 Buckman Act sending its men and team to Gainesville, FSU's 1947 return, and the governor-brokered first game in 1958",
   "checked_at": "2026-11-28T18:45:00Z"
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0b2b4b428b1efd420775da",
+  "scheduled_at": "2026-11-29T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
- "x": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0b2b578ae7fc2fe6009da2",
+  "scheduled_at": "2026-11-29T17:00:00Z",
+  "note": "auto cover (Buffer has no TikTok cover setting); no AI label"
+ },
+ "x": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0b2b5e0d210c65350f9d45",
+  "scheduled_at": "2026-11-29T17:00:00Z",
+  "note": "full social caption + social cut"
+ }
 }
