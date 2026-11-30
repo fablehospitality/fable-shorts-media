@@ -41,7 +41,13 @@
   "status": "scheduled",
   "via": "buffer",
   "buffer_post_id": "6b0c7aa70a3d028a36004fc4",
-  "scheduled_at": "2026-11-30T17:00:00Z"
+  "scheduled_at": "2026-11-30T17:00:00Z",
+  "id": "vGsTnj5D7p8",
+  "url": "https://youtube.com/shorts/vGsTnj5D7p8",
+  "studio": "https://studio.youtube.com/video/vGsTnj5D7p8/edit",
+  "thumbnail": "set",
+  "tags": "set",
+  "published_at": "2026-11-30T17:04:06Z"
  },
  "facebook": {
   "post_id": "1010664088763304",
