@@ -48,7 +48,12 @@
   "posted_at": "2026-12-01T17:04:30Z",
   "cover": "auto"
  },
- "instagram": {},
+ "instagram": {
+  "post_id": "17951410719388444",
+  "posted_at": "2026-12-01T17:06:48Z",
+  "url": "https://www.instagram.com/reel/DgaeWxjuyTi/",
+  "cover": "custom"
+ },
  "tiktok": {
   "status": "scheduled",
   "via": "buffer",
