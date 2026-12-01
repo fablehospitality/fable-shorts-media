@@ -49,9 +49,26 @@
    "yt_week_over_100k": 0
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0f1ee3107a62911d07b583",
+  "scheduled_at": "2026-12-02T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
- "x": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0f1eeee85468c8e200de77",
+  "scheduled_at": "2026-12-02T17:00:00Z",
+  "note": "auto cover (frame 0); no AI label"
+ },
+ "x": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b0f1ef7a7710364660df980",
+  "scheduled_at": "2026-12-02T17:00:00Z",
+  "note": "full social caption + social cut"
+ }
 }
