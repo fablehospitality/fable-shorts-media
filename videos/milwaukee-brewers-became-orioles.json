@@ -43,7 +43,12 @@
   "buffer_post_id": "6b0dcc2536d74d2d2809d884",
   "scheduled_at": "2026-12-01T17:00:00Z",
   "id": "-d3zCQ-z5Zk",
-  "confirmed_public_at": "2026-12-01T17:09:00Z"
+  "confirmed_public_at": "2026-12-01T17:09:00Z",
+  "url": "https://youtube.com/shorts/-d3zCQ-z5Zk",
+  "studio": "https://studio.youtube.com/video/-d3zCQ-z5Zk/edit",
+  "thumbnail": "set",
+  "tags": "set",
+  "published_at": "2026-12-01T17:05:23Z"
  },
  "facebook": {
   "post_id": "1119018267640352",
