@@ -53,7 +53,13 @@
   "status": "scheduled",
   "via": "buffer",
   "buffer_post_id": "6b0f1ee3107a62911d07b583",
-  "scheduled_at": "2026-12-02T17:00:00Z"
+  "scheduled_at": "2026-12-02T17:00:00Z",
+  "id": "Uo779DQlWf4",
+  "privacy": "public",
+  "checked_at": "2026-12-02T17:05:43Z",
+  "url": "https://youtube.com/shorts/Uo779DQlWf4",
+  "studio": "https://studio.youtube.com/video/Uo779DQlWf4/edit",
+  "published_at": "2026-12-02T17:05:04Z"
  },
  "facebook": {
   "post_id": "4215532528581616",
