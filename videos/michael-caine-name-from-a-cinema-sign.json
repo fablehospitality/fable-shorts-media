@@ -50,19 +50,22 @@
   }
  },
  "youtube": {
-  "status": "scheduled",
+  "status": "public",
   "via": "buffer",
   "buffer_post_id": "6b106fa508f8a71fa50fd6c5",
-  "scheduled_at": "2026-12-03T17:00:00Z"
+  "scheduled_at": "2026-12-03T17:00:00Z",
+  "id": "A4QGzWnUrtM",
+  "url": "https://youtube.com/shorts/A4QGzWnUrtM",
+  "confirmed_public_at": "2026-12-03T17:06:00Z"
  },
  "facebook": {
   "post_id": "1746336160455758",
-  "posted_at": "2026-12-03T17:04:00Z",
+  "posted_at": "2026-12-03T17:03:00Z",
   "cover": "auto"
  },
  "instagram": {
   "post_id": "18026016041949840",
-  "posted_at": "2026-12-03T17:06:00Z",
+  "posted_at": "2026-12-03T17:04:00Z",
   "url": "https://www.instagram.com/reel/Dgfnw1cso31/",
   "cover": "custom"
  },
