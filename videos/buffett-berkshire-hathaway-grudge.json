@@ -54,7 +54,12 @@
   "buffer_post_id": "6b11c2178cda6c780402c663",
   "scheduled_at": "2026-12-04T17:00:00Z"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "1329944832591723",
+  "posted_at": "2026-12-04T17:03:59Z",
+  "cover": "auto",
+  "url": "https://www.facebook.com/1328931110311762/videos/1329944832591723"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
