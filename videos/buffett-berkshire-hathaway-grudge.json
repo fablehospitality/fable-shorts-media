@@ -57,7 +57,10 @@
   "url": "https://youtube.com/shorts/5oQZkLWgeLI",
   "studio": "https://studio.youtube.com/video/5oQZkLWgeLI/edit",
   "published_at": "2026-12-04T17:04:09Z",
-  "confirmed_public_at": "2026-12-04T17:06:00Z"
+  "confirmed_public_at": "2026-12-04T17:06:00Z",
+  "thumbnail": "set",
+  "tags": "set",
+  "followup_at": "2026-12-04T17:22:00Z"
  },
  "facebook": {
   "post_id": "1329944832591723",
