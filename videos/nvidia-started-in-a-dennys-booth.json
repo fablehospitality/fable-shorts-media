@@ -1,0 +1,63 @@
+{
+ "slug": "nvidia-started-in-a-dennys-booth",
+ "title": "Jensen Huang Started Nvidia at Denny's. Then It Nearly Went Broke.",
+ "description": "Jensen Huang and two fellow chip engineers planned Nvidia in a booth at a Denny's in East San Jose. Three years later, the company was about a month from running out of cash, and one chip decided whether it would survive.\n\n🚶 Visiting San Diego? Explore its history on a guided tour with Fable: https://fablehospitality.com\nSubscribe for a new history story every day.\n\nEvery frame is drawn with code. No stock footage, no AI video.\n\nA note on the story: Nvidia was founded on April 5, 1993, by Jensen Huang, Chris Malachowsky and Curtis Priem, who planned it at the Denny's on Berryessa Road in East San Jose (Nvidia's own account places the meeting in 1993; Wikipedia says the three met there often in late 1992 and founded the company in a meeting at a breakfast booth). Denny's dedicated the booth with a plaque in September 2023. The company started with $40,000 in the bank, and its name comes from \"invidia,\" Latin for envy. Its first chip, the NV1 (1995), rendered with quadratic surfaces, while Microsoft's Direct3D used triangles, and it sold poorly. In 1996 Nvidia was about a month away from running out of cash; its unofficial motto became \"our company is thirty days from going out of business.\" Sega, which had hired Nvidia for a console chip it could not deliver, still invested $5 million; Huang later said it \"gave us six months to live.\" The RIVA 128 (1997) sold about a million units in four months. On October 29, 2025, Nvidia became the first company to reach a $5 trillion market value.\n\nImages: Jensen Huang at Stanford, April 30, 2026 (Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons); Jensen Huang at Computex Taipei, 2016 (NVIDIA Taiwan, CC BY 2.0, via Wikimedia Commons). The chips, shapes and cards are drawn in code; maps from Natural Earth (world-atlas) and US Census (us-atlas) outlines.\nSources: NVIDIA blog, \"NVIDIA Founder and CEO Jensen Huang Returns to Denny's Where NVIDIA Launched a Trillion-Dollar Vision\" (Sept 26, 2023); PC Gamer (Sept 27, 2023); Wikipedia, Nvidia and Jensen Huang; Inc., \"Against a Wall: How Jensen Huang Saved Nvidia in the 1990s\"; Tom's Hardware and The Next Web on Sega's $5 million investment; AP/OPB and Fortune on the $5 trillion valuation (Oct 29, 2025).\nNarration voice is synthetic.\n\n#JensenHuang #Nvidia #TechHistory #SiliconValley #BusinessHistory #History #Shorts",
+ "tags": [
+  "Jensen Huang",
+  "Nvidia",
+  "Nvidia history",
+  "how Nvidia started",
+  "Nvidia Denny's",
+  "Denny's booth Nvidia",
+  "Nvidia founders",
+  "Chris Malachowsky",
+  "Curtis Priem",
+  "RIVA 128",
+  "NV1",
+  "Sega Nvidia",
+  "Nvidia 5 trillion",
+  "Silicon Valley history",
+  "tech history",
+  "business history",
+  "history shorts"
+ ],
+ "categoryId": "27",
+ "publishAt": "2026-12-06T01:00:00Z",
+ "social": "How Jensen Huang started Nvidia in a Denny's booth in San Jose\nThree years later it was a month from running out of cash, and one chip decided what happened next.\nHave you ever eaten at a Denny's? Yes or no?\nVisiting San Diego? Explore its history on a guided tour with Fable: fablehospitality.com\n#jensenhuang #nvidia #techhistory #siliconvalley #history",
+ "hook": "Nvidia started in a booth at a Denny's.",
+ "cta": {
+  "youtube": "Subscribe for the stories behind famous companies, every day.",
+  "social": "Follow for the stories behind famous companies, every day."
+ },
+ "video": "nvidia-started-in-a-dennys-booth.mp4",
+ "social_video": "nvidia-started-in-a-dennys-booth_social.mp4",
+ "thumb": "nvidia-started-in-a-dennys-booth_thumb.jpg",
+ "source": "trend",
+ "trend": {
+  "term": "Jensen Huang",
+  "traffic": null,
+  "headline": "Crawford wants Jensen Huang before the whole Intel Committee - Politico",
+  "angle": "how it started: Nvidia planned in a Denny's booth, nearly broke in 1996, saved by Sega's $5M and the RIVA 128",
+  "checked_at": "2026-12-04T18:48:00Z",
+  "score": 1.477,
+  "family": "company",
+  "signals": {
+   "sources": [
+    "google_news",
+    "wikipedia_top"
+   ],
+   "wiki_outlier": 3.74,
+   "wiki_label": "fast",
+   "yt_week_median_views": 183533,
+   "yt_week_over_100k": 10
+  }
+ },
+ "youtube": {},
+ "facebook": {},
+ "instagram": {},
+ "tiktok": {},
+ "x": {
+  "status": "skipped",
+  "note": "X posting stopped at Jackson's request (2026-12-01)"
+ }
+}
