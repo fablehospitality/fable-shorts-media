@@ -52,10 +52,21 @@
    "yt_week_over_100k": 10
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1447ab413e3f96f1056857",
+  "scheduled_at": "2026-12-06T01:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1447b0529254d33305abc4",
+  "scheduled_at": "2026-12-06T01:00:00Z",
+  "note": "auto cover (Buffer can't set a TikTok cover)"
+ },
  "x": {
   "status": "skipped",
   "note": "X posting stopped at Jackson's request (2026-12-01)"
