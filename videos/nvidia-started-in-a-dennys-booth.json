@@ -64,7 +64,12 @@
   "tags": "set",
   "public_at": "2026-12-06T01:01:15Z"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "2645203662666714",
+  "posted_at": "2026-12-06T17:03:48Z",
+  "cover": "auto",
+  "note": "posted late (publishAt 2026-12-06 01:00Z) by the 9 AM run"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
