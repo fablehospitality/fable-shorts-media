@@ -52,7 +52,11 @@
   "buffer_post_id": "6b1463fb68d8d5e2500fa7a1",
   "scheduled_at": "2026-12-06T17:00:00Z"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "1169941062677318",
+  "posted_at": "2026-12-06T17:03:27Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
