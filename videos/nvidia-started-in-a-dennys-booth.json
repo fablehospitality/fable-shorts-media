@@ -70,7 +70,13 @@
   "cover": "auto",
   "note": "posted late (publishAt 2026-12-06 01:00Z) by the 9 AM run"
  },
- "instagram": {},
+ "instagram": {
+  "post_id": "18019151480989150",
+  "posted_at": "2026-12-06T17:05:53Z",
+  "url": "https://www.instagram.com/reel/DgnWPRguFCp/",
+  "cover": "custom",
+  "note": "posted late (publishAt 2026-12-06 01:00Z) by the 9 AM run"
+ },
  "tiktok": {
   "status": "scheduled",
   "via": "buffer",
