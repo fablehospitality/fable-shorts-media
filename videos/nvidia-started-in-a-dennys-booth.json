@@ -56,7 +56,13 @@
   "status": "scheduled",
   "via": "buffer",
   "buffer_post_id": "6b1447ab413e3f96f1056857",
-  "scheduled_at": "2026-12-06T01:00:00Z"
+  "scheduled_at": "2026-12-06T01:00:00Z",
+  "id": "yKP65KrxR6A",
+  "url": "https://youtube.com/shorts/yKP65KrxR6A",
+  "studio": "https://studio.youtube.com/video/yKP65KrxR6A/edit",
+  "thumbnail": "set",
+  "tags": "set",
+  "public_at": "2026-12-06T01:01:15Z"
  },
  "facebook": {},
  "instagram": {},
