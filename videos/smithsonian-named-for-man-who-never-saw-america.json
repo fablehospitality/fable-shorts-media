@@ -50,7 +50,13 @@
   "cover": "auto",
   "url": "https://www.facebook.com/1328931110311762/videos/1857727842227109"
  },
- "instagram": {},
+ "instagram": {
+  "post_id": "17877405756601424",
+  "posted_at": "2026-12-07T17:05:14Z",
+  "url": "https://www.instagram.com/reel/Dgp6-FShaXU/",
+  "cover": "custom",
+  "container_id": "18134021887870432"
+ },
  "tiktok": {
   "status": "scheduled",
   "via": "buffer",
