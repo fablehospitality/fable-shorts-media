@@ -39,10 +39,15 @@
   "scout_top": "shedeur sanders 1.016"
  },
  "youtube": {
-  "status": "scheduled",
+  "status": "public",
   "via": "buffer",
   "buffer_post_id": "6b15b5e762f03597ee0523b3",
-  "scheduled_at": "2026-12-07T17:00:00Z"
+  "scheduled_at": "2026-12-07T17:00:00Z",
+  "id": "oP7cRL3cJMg",
+  "url": "https://youtube.com/shorts/oP7cRL3cJMg",
+  "studio": "https://studio.youtube.com/video/oP7cRL3cJMg/edit",
+  "published_at": "2026-12-07T17:09:42Z",
+  "confirmed_public_at": "2026-12-07T17:20:00Z"
  },
  "facebook": {
   "post_id": "1857727842227109",
