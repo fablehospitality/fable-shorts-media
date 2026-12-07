@@ -35,12 +35,19 @@
  "thumb": "alonzo-horton-bought-downtown-san-diego-265_thumb.jpg",
  "source": "research",
  "trend": null,
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b17070b581dd22d270d6819",
+  "scheduled_at": "2026-12-08T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
- "x": {
-  "status": "skipped",
-  "note": "X posting stopped 2026-12-01"
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b17071011f005b03b095575",
+  "scheduled_at": "2026-12-08T17:00:00Z",
+  "note": "auto cover (frame 0)"
  }
 }
