@@ -46,10 +46,15 @@
     "signals": {}
   },
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b1857c9d99abcbcee05e5b3",
-    "scheduled_at": "2026-12-09T17:00:00Z"
+    "scheduled_at": "2026-12-09T17:00:00Z",
+    "id": "FR_4t9olIoU",
+    "url": "https://youtube.com/shorts/FR_4t9olIoU",
+    "studio": "https://studio.youtube.com/video/FR_4t9olIoU/edit",
+    "public_at": "2026-12-09T17:04:01Z",
+    "confirmed_public_at": "2026-12-09T17:06:00Z"
   },
   "facebook": {
     "post_id": "2259489558327549",
