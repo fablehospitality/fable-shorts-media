@@ -45,8 +45,19 @@
   "family": "history",
   "signals": {}
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b19a81f42e4a634c0014f6a",
+  "scheduled_at": "2026-12-10T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b19a825df808532d7004669",
+  "scheduled_at": "2026-12-10T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ }
 }
