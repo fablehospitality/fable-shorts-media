@@ -34,10 +34,21 @@
  "source": "research",
  "bucket": "A",
  "city": "Los Angeles",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1af9e74933040a6f089a69",
+  "scheduled_at": "2026-12-11T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1af9f444910cb13004b5e2",
+  "scheduled_at": "2026-12-11T17:00:00Z",
+  "note": "auto cover, no AI label"
+ },
  "x": {
   "status": "skipped",
   "note": "X stopped 2026-12-01"
