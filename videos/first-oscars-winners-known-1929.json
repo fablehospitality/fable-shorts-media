@@ -21,9 +21,9 @@
  ],
  "categoryId": "27",
  "publishAt": "2026-12-11T17:00:00Z",
- "social": "The first Oscars: winners known months before the dinner at Hollywood's Roosevelt Hotel.\nThe reason a 1929 Hollywood dinner became the biggest night in movies.\nWould you have sat through a ceremony with no suspense? Yes or no?\nWalk this history in person with Fable Hospitality: fablehospitality.com/tours\n#Oscars #HollywoodRoosevelt #LosAngeles #History #HistoryFacts",
- "social_instagram": "The first Oscars: winners known months before the dinner at Hollywood's Roosevelt Hotel.\nThe reason a 1929 Hollywood dinner became the biggest night in movies.\nWould you have sat through a ceremony with no suspense? Yes or no?\nWalk this history in person: tour details in link in bio\n#Oscars #HollywoodRoosevelt #LosAngeles #History #HistoryFacts",
- "hook": "The first Oscar winners were announced months before the show.",
+ "social": "The first Oscars, Hollywood Roosevelt Hotel, 1929: the winners were known three months early.\nThen a newspaper spoiled the night, and the Academy changed the rules for good.\nWould you rather know the winners ahead of time, or keep the envelope?\nWalk this history in person with Fable Hospitality: fablehospitality.com/tours\n#Oscars #HollywoodRoosevelt #LosAngeles #History #HistoryFacts",
+ "social_instagram": "The first Oscars, Hollywood Roosevelt Hotel, 1929: the winners were known three months early.\nThen a newspaper spoiled the night, and the Academy changed the rules for good.\nWould you rather know the winners ahead of time, or keep the envelope?\nWalk this history in person with Fable. Tour details: link in bio\n#Oscars #HollywoodRoosevelt #LosAngeles #History #HistoryFacts",
+ "hook": "The first Oscar winners were announced three months early.",
  "cta": {
   "youtube": "Subscribe for Hollywood history, every day.",
   "social": "Follow for Hollywood history, every day."
@@ -52,5 +52,10 @@
  "x": {
   "status": "skipped",
   "note": "X stopped 2026-12-01"
+ },
+ "cut_v2": {
+  "made": "2026-12-10",
+  "note": "Rebuilt cut (47 s, 12 boards, AAC audio) replaced the first 33 s cut in this repo. The Buffer YouTube and TikTok posts still carry the first cut (Buffer copied the media at queue time); Facebook and Instagram use this repo's files.",
+  "lines": 12
  }
 }
