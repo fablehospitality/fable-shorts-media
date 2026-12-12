@@ -38,10 +38,13 @@
   "source": "research",
   "trend": null,
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b1c4c47bc6b424f7800c09a",
-    "scheduled_at": "2026-12-12T17:00:00Z"
+    "scheduled_at": "2026-12-12T17:00:00Z",
+    "id": "OTcxEthnSdU",
+    "confirmed_public_at": "2026-12-12T17:08:00Z",
+    "url": "https://youtube.com/shorts/OTcxEthnSdU"
   },
   "facebook": {
     "post_id": "1148307248193923",
