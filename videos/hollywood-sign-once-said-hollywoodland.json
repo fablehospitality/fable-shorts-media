@@ -37,10 +37,15 @@
   "city": "Los Angeles",
   "trend": null,
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b1d9ca7f7e51d4c0c02df85",
-    "scheduled_at": "2026-12-13T17:00:00Z"
+    "scheduled_at": "2026-12-13T17:00:00Z",
+    "id": "JhEOVaHA8hI",
+    "url": "https://youtube.com/shorts/JhEOVaHA8hI",
+    "studio": "https://studio.youtube.com/video/JhEOVaHA8hI/edit",
+    "public_at": "2026-12-13T17:02:23Z",
+    "confirmed_public_at": "2026-12-13T17:06:15Z"
   },
   "facebook": {
     "post_id": "1465864639049226",
