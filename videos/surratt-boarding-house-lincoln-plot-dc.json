@@ -34,8 +34,19 @@
  "source": "research",
  "bucket": "C",
  "city": "Washington DC",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1ef0a6e316e84ad00f5f0b",
+  "scheduled_at": "2026-12-14T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b1ef0acd14cce5ad60c5fc7",
+  "scheduled_at": "2026-12-14T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ }
 }
