@@ -35,10 +35,15 @@
   "bucket": "C",
   "city": "Washington DC",
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b1ef0a6e316e84ad00f5f0b",
-    "scheduled_at": "2026-12-14T17:00:00Z"
+    "scheduled_at": "2026-12-14T17:00:00Z",
+    "id": "wWrm5i_fGMA",
+    "url": "https://youtube.com/shorts/wWrm5i_fGMA",
+    "studio": "https://studio.youtube.com/video/wWrm5i_fGMA/edit",
+    "public_at": "2026-12-14T17:04:39Z",
+    "confirmed_public_at": "2026-12-14T17:08:00Z"
   },
   "facebook": {
     "post_id": "29894448106857309",
