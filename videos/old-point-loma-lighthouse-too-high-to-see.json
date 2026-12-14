@@ -38,8 +38,19 @@
   "note": "no scout trend fit bucket A / San Diego; scout top 10: gemini center, lee majors, oracle, ufc 335, farrah fawcett, diego lopes, dick van dyke, charles oliveira, sergei pavlovich, karen velez",
   "checked_at": "2026-12-14"
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b20407481d2c0363c094872",
+  "scheduled_at": "2026-12-15T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b20407f6b07dcb7850d5f54",
+  "scheduled_at": "2026-12-15T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ }
 }
