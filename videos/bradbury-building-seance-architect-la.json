@@ -38,8 +38,14 @@
  "source": "research",
  "bucket": "C",
  "city": "Los Angeles",
- "youtube": {},
+ "youtube": {
+  "status": "pending",
+  "note": "Zapier MCP 502 during the 2026-12-15 run; Buffer not yet scheduled"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {}
+ "tiktok": {
+  "status": "pending",
+  "note": "Zapier MCP 502 during the 2026-12-15 run"
+ }
 }
