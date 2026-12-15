@@ -39,10 +39,11 @@
     "checked_at": "2026-12-14"
   },
   "youtube": {
-    "status": "scheduled",
+    "status": "error",
     "via": "buffer",
     "buffer_post_id": "6b20407481d2c0363c094872",
-    "scheduled_at": "2026-12-15T17:00:00Z"
+    "scheduled_at": "2026-12-15T17:00:00Z",
+    "error": "Buffer: daily posting limit for this channel has been reached (checked 2026-12-15T17:17Z; not on the channel 16 min after publishAt)"
   },
   "facebook": {
     "post_id": "3557473081089318",
