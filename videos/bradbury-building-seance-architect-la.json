@@ -39,10 +39,15 @@
   "bucket": "C",
   "city": "Los Angeles",
   "youtube": {
-    "status": "scheduled",
+    "status": "public",
     "via": "buffer",
     "buffer_post_id": "6b21abd0626d8e4e9f094918",
-    "scheduled_at": "2026-12-16T17:00:00Z"
+    "scheduled_at": "2026-12-16T17:00:00Z",
+    "id": "AuNlpkvQEOQ",
+    "url": "https://youtube.com/shorts/AuNlpkvQEOQ",
+    "studio": "https://studio.youtube.com/video/AuNlpkvQEOQ/edit",
+    "public_at": "2026-12-16T17:04:56Z",
+    "confirmed_public_at": "2026-12-16T17:06:11Z"
   },
   "facebook": {
     "post_id": "2427643041305222",
