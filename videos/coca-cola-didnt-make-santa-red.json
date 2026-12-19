@@ -56,7 +56,14 @@
   "status": "scheduled",
   "via": "buffer (Zap workflow)",
   "buffer_post_id": "6b258546b1e40fbd1606b376",
-  "scheduled_at": "2026-12-19T17:00:00Z"
+  "scheduled_at": "2026-12-19T17:00:00Z",
+  "id": "3tMO-bNRpCA",
+  "url": "https://youtube.com/shorts/3tMO-bNRpCA",
+  "studio": "https://studio.youtube.com/video/3tMO-bNRpCA/edit",
+  "public_at": "2026-12-19T17:03:01Z",
+  "tags": "set (Zap workflow)",
+  "thumbnail": "set by the Zap workflow",
+  "playlist": "The Story Behind added"
  },
  "facebook": {
   "post_id": "3822102657937777",
