@@ -51,10 +51,21 @@
    "yt_week_over_100k": null
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "buffer (Zap workflow)",
+  "buffer_post_id": "6b26d85367f54e57210fa9f8",
+  "scheduled_at": "2026-12-20T17:00:00Z"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer (Zap workflow)",
+  "buffer_post_id": "6b26d858be3bc6816e0f8fda",
+  "scheduled_at": "2026-12-20T17:00:00Z",
+  "note": "auto cover"
+ },
  "x": {
   "status": "skipped",
   "note": "X posting stopped 2026-12-01"
