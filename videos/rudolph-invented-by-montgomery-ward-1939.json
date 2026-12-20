@@ -51,9 +51,29 @@
    "yt_week_over_100k": null
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "via": "zapier upload (private + publish_at)",
+  "id": "c1o77aYN1u4",
+  "url": "https://youtube.com/shorts/c1o77aYN1u4",
+  "studio": "https://studio.youtube.com/video/c1o77aYN1u4/edit",
+  "scheduled_at": "2026-12-21T17:00:00Z",
+  "thumbnail": "sent with upload",
+  "tags": "sent with upload",
+  "playlist": "The Story Behind added (PLXgSbPQWD5lc)",
+  "note": "Buffer skipped for YouTube: its daily YouTube limit failed at publish time on 12-15, 12-18 and 12-20, so YouTube itself publishes at 9:00 AM PT"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
- "x": {}
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b28296b8874e686e10965b5",
+  "scheduled_at": "2026-12-21T17:00:00Z",
+  "note": "auto cover"
+ },
+ "x": {
+  "status": "skipped",
+  "note": "X is off since 2026-12-01"
+ }
 }
