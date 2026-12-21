@@ -63,7 +63,11 @@
   "playlist": "The Story Behind added (PLXgSbPQWD5lc)",
   "note": "Buffer skipped for YouTube: its daily YouTube limit failed at publish time on 12-15, 12-18 and 12-20, so YouTube itself publishes at 9:00 AM PT"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "1214096971190942",
+  "posted_at": "2026-12-21T17:03:10Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
