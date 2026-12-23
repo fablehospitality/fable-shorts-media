@@ -55,10 +55,24 @@
    "yt_week_over_100k": null
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "id": "QtKTt180OR4",
+  "url": "https://youtube.com/shorts/QtKTt180OR4",
+  "studio": "https://studio.youtube.com/video/QtKTt180OR4/edit",
+  "publishAt": "2026-12-24T17:00:00Z",
+  "thumbnail": "sent with upload",
+  "playlist": "added"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "route": "buffer",
+  "id": "6b2c209e71906346220b0203",
+  "scheduled_at": "2026-12-24T17:00:00Z"
+ },
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
