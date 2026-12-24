@@ -58,5 +58,21 @@
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
+ },
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "id": "8cL3lB27zhQ",
+  "url": "https://youtube.com/shorts/8cL3lB27zhQ",
+  "studio": "https://studio.youtube.com/video/8cL3lB27zhQ/edit",
+  "publishAt": "2026-12-25T17:00:00Z",
+  "thumbnail": "sent with upload",
+  "playlist": "added"
+ },
+ "tiktok": {
+  "status": "scheduled",
+  "route": "buffer",
+  "id": "6b2d7122cfbb6f68e40aa0f2",
+  "scheduled_at": "2026-12-25T17:00:00Z"
  }
 }
