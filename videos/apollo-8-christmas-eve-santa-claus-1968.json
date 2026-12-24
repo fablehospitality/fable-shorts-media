@@ -65,7 +65,11 @@
   "thumbnail": "sent with upload",
   "playlist": "added"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "2343163319808130",
+  "posted_at": "2026-12-24T17:03:05Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
