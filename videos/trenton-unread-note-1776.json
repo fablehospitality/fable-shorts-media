@@ -44,8 +44,22 @@
     "status": "skipped",
     "note": "X is off since 2026-12-01"
   },
-  "youtube": {},
-  "tiktok": {},
+  "youtube": {
+    "status": "scheduled",
+    "route": "zapier",
+    "id": "6fr3llp_kL8",
+    "url": "https://youtube.com/shorts/6fr3llp_kL8",
+    "studio": "https://studio.youtube.com/video/6fr3llp_kL8/edit",
+    "publishAt": "2026-12-26T17:00:00Z",
+    "thumbnail": "sent with upload",
+    "playlist": "added"
+  },
+  "tiktok": {
+    "status": "scheduled",
+    "route": "buffer",
+    "id": "6b2ebffc513aeaf36b00eb72",
+    "scheduled_at": "2026-12-26T17:00:00Z"
+  },
   "facebook": {},
   "instagram": {}
 }
