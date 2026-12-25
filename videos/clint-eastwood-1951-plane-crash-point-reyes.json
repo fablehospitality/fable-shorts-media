@@ -74,5 +74,10 @@
   "route": "buffer",
   "id": "6b2d7122cfbb6f68e40aa0f2",
   "scheduled_at": "2026-12-25T17:00:00Z"
+ },
+ "facebook": {
+  "post_id": "1070178156096490",
+  "posted_at": "2026-12-25T17:03:27Z",
+  "cover": "auto"
  }
 }
