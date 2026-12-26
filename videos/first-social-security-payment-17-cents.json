@@ -56,7 +56,16 @@
    "yt_week_over_100k": 3
   }
  },
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "buffer",
+  "via": "buffer (zapier upload failed)",
+  "buffer_post_id": "6b3030057dc8b986be058a18",
+  "publishAt": "2026-12-27T17:00:00Z",
+  "thumbnail": "pending, set after it is live",
+  "tags": "pending, set after it is live",
+  "playlist": "pending"
+ },
  "facebook": {},
  "instagram": {},
  "tiktok": {
