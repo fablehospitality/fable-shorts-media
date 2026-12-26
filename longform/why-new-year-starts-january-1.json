@@ -66,5 +66,10 @@
   "angle": "the war that put New Year on January 1",
   "note": "trend scout failed with 429s on 2026-12-26; topic picked from Google Trends RSS and web search in New Year week"
  },
- "youtube": {}
+ "youtube": {
+  "id": "_QU0IMCM1RI",
+  "url": "https://youtu.be/_QU0IMCM1RI",
+  "studio": "https://studio.youtube.com/video/_QU0IMCM1RI/edit",
+  "thumbnail": "set"
+ }
 }
