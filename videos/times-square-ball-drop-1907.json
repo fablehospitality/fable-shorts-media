@@ -45,7 +45,13 @@
  "youtube": {},
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b316878cab92012d2042aa1",
+  "scheduled_at": "2026-12-28T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ },
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
