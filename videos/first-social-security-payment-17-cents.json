@@ -57,14 +57,18 @@
   }
  },
  "youtube": {
-  "status": "scheduled",
+  "status": "public",
   "route": "buffer",
   "via": "buffer (zapier upload failed)",
   "buffer_post_id": "6b3030057dc8b986be058a18",
   "publishAt": "2026-12-27T17:00:00Z",
-  "thumbnail": "pending, set after it is live",
-  "tags": "pending, set after it is live",
-  "playlist": "pending"
+  "thumbnail": "set after it went live",
+  "tags": "set after it went live",
+  "playlist": "added",
+  "id": "nqtmGgSRVzU",
+  "url": "https://youtube.com/shorts/nqtmGgSRVzU",
+  "studio": "https://studio.youtube.com/video/nqtmGgSRVzU/edit",
+  "published_at": "2026-12-27T17:02:30Z"
  },
  "facebook": {
   "post_id": "1617103780186633",
