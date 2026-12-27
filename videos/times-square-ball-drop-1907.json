@@ -42,7 +42,16 @@
  "social_video": "times-square-ball-drop-1907_social.mp4",
  "thumb": "times-square-ball-drop-1907_thumb.jpg",
  "source": "seasonal slate",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "buffer",
+  "via": "buffer (zapier upload failed)",
+  "buffer_post_id": "6b3186372cb4b2bc8608d642",
+  "publishAt": "2026-12-28T17:00:00Z",
+  "thumbnail": "to set after it goes live",
+  "tags": "to set after it goes live",
+  "playlist": "to add after it goes live"
+ },
  "facebook": {},
  "instagram": {},
  "tiktok": {
