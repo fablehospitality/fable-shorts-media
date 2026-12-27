@@ -66,7 +66,11 @@
   "tags": "pending, set after it is live",
   "playlist": "pending"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "1617103780186633",
+  "posted_at": "2026-12-27T17:03:07Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
