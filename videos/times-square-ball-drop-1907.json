@@ -52,7 +52,11 @@
   "tags": "to set after it goes live",
   "playlist": "to add after it goes live"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "1168016352667987",
+  "posted_at": "2026-12-28T17:03:15Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
