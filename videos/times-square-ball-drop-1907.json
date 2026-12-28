@@ -43,14 +43,18 @@
  "thumb": "times-square-ball-drop-1907_thumb.jpg",
  "source": "seasonal slate",
  "youtube": {
-  "status": "scheduled",
+  "status": "public",
   "route": "buffer",
   "via": "buffer (zapier upload failed)",
   "buffer_post_id": "6b3186372cb4b2bc8608d642",
   "publishAt": "2026-12-28T17:00:00Z",
-  "thumbnail": "to set after it goes live",
-  "tags": "to set after it goes live",
-  "playlist": "to add after it goes live"
+  "thumbnail": "set after it went live",
+  "tags": "set after it went live",
+  "playlist": "added",
+  "id": "j6OZ1Oj2GGY",
+  "url": "https://youtube.com/shorts/j6OZ1Oj2GGY",
+  "studio": "https://studio.youtube.com/video/j6OZ1Oj2GGY/edit",
+  "published_at": "2026-12-28T17:04:17Z"
  },
  "facebook": {
   "post_id": "1168016352667987",
@@ -64,11 +68,12 @@
   "cover": "custom"
  },
  "tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_post_id": "6b316878cab92012d2042aa1",
   "scheduled_at": "2026-12-28T17:00:00Z",
-  "note": "auto cover (frame 0)"
+  "note": "auto cover (frame 0)",
+  "url": "https://www.tiktok.com/@fablehospitality/video/7724401875788877070"
  },
  "x": {
   "status": "skipped",
