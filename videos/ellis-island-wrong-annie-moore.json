@@ -38,11 +38,31 @@
  "city": "",
  "series": "The Story Behind",
  "look": "oneshot",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "via": "zapier upload, short call first, then full details",
+  "id": "cK1Rp7enaGE",
+  "url": "https://youtube.com/shorts/cK1Rp7enaGE",
+  "studio": "https://studio.youtube.com/video/cK1Rp7enaGE/edit",
+  "publishAt": "2026-12-30T17:00:00Z",
+  "thumbnail": "set",
+  "tags": "set",
+  "playlist": "added"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
- "x": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b340ac6271c375efe0233a9",
+  "scheduled_at": "2026-12-30T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ },
+ "x": {
+  "status": "skipped",
+  "note": "X is off since 2026-12-01"
+ },
  "social_instagram": "🗽 For years, Ellis Island honored the wrong Annie Moore.\n⠀\nThe first immigrant got a gold coin, made the papers, and disappeared. Then a family in Texas got her place in history.\n⠀\nDid anyone in your family come through Ellis Island?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#EllisIsland #AnnieMoore #IrishHistory #History #HistoryFacts",
  "social_tiktok": "🗽 For years, Ellis Island honored the wrong Annie Moore.\n⠀\nThe first immigrant got a gold coin, made the papers, and disappeared. Then a family in Texas got her place in history.\n⠀\nDid anyone in your family come through Ellis Island?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#EllisIsland #AnnieMoore #IrishHistory #History #HistoryFacts"
 }
