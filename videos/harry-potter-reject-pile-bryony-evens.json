@@ -57,15 +57,18 @@
   "note": "X is off since 2026-12-01"
  },
  "youtube": {
-  "status": "failed, retrying",
-  "route": "buffer",
-  "via": "buffer (zapier upload failed)",
-  "buffer_post_id": "6b32ce1f1f882b6cdd088218",
+  "status": "public",
+  "route": "zapier",
+  "via": "zapier upload, public, after Buffer hit its daily limit",
+  "buffer_post_id": "6b32ce1f1f882b6cdd088218 (error)",
   "publishAt": "2026-12-29T17:00:00Z",
-  "thumbnail": "to set after it goes live",
-  "tags": "to set after it goes live",
-  "playlist": "to add after it goes live",
-  "note": "Buffer: daily posting limit at 9:00 AM PT Dec 29; Zapier 429"
+  "thumbnail": "set",
+  "tags": "set",
+  "playlist": "added",
+  "id": "cS2JPhqGcAw",
+  "url": "https://youtube.com/shorts/cS2JPhqGcAw",
+  "studio": "https://studio.youtube.com/video/cS2JPhqGcAw/edit",
+  "published_at": "2026-12-29T18:06:00Z"
  },
  "facebook": {
   "post_id": "2253085162751573",
