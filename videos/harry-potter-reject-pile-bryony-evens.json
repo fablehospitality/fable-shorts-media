@@ -45,25 +45,27 @@
  "source": "trend",
  "social_tiktok": "📚 An office manager pulled Harry Potter out of the reject pile.\n⠀\nHer agency didn't even do children's books. She opened the black folder anyway, and started laughing.\n⠀\nWhich book would you have saved from the reject pile?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#HarryPotter #JKRowling #BookTok #History #HistoryFacts",
  "tiktok": {
-  "status": "scheduled",
+  "status": "posted",
   "via": "buffer",
   "buffer_post_id": "6b32bae897291dcc9c00f1f4",
   "scheduled_at": "2026-12-29T17:00:00Z",
-  "note": "auto cover (frame 0)"
+  "note": "auto cover (frame 0)",
+  "url": "https://www.tiktok.com/@fablehospitality/video/7724773016416111885"
  },
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
  },
  "youtube": {
-  "status": "scheduled",
+  "status": "failed, retrying",
   "route": "buffer",
   "via": "buffer (zapier upload failed)",
   "buffer_post_id": "6b32ce1f1f882b6cdd088218",
   "publishAt": "2026-12-29T17:00:00Z",
   "thumbnail": "to set after it goes live",
   "tags": "to set after it goes live",
-  "playlist": "to add after it goes live"
+  "playlist": "to add after it goes live",
+  "note": "Buffer: daily posting limit at 9:00 AM PT Dec 29; Zapier 429"
  },
  "facebook": {
   "post_id": "2253085162751573",
