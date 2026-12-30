@@ -50,5 +50,24 @@
   "note": "X is off since 2026-12-01"
  },
  "social_instagram": "🐂 The man behind King Ranch bought every cow in a Mexican town.\n⠀\nThen he turned around and asked the whole town to come with him. Their families have worked that land for seven generations.\n⠀\nWho really built King Ranch: the captain, or the town?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#KingRanch #TexasHistory #Vaqueros #History #HistoryFacts",
- "social_tiktok": "🐂 The man behind King Ranch bought every cow in a Mexican town.\n⠀\nThen he turned around and asked the whole town to come with him. Their families have worked that land for seven generations.\n⠀\nWho really built King Ranch: the captain, or the town?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#KingRanch #TexasHistory #Vaqueros #History #HistoryFacts"
+ "social_tiktok": "🐂 The man behind King Ranch bought every cow in a Mexican town.\n⠀\nThen he turned around and asked the whole town to come with him. Their families have worked that land for seven generations.\n⠀\nWho really built King Ranch: the captain, or the town?\n⠀\nFollow Fable History for a new story every day.\n⠀\n#KingRanch #TexasHistory #Vaqueros #History #HistoryFacts",
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "via": "zapier upload, short call first, then full details",
+  "id": "TlllQO_m_bY",
+  "url": "https://youtube.com/shorts/TlllQO_m_bY",
+  "studio": "https://studio.youtube.com/video/TlllQO_m_bY/edit",
+  "publishAt": "2026-12-31T17:00:00Z",
+  "thumbnail": "set",
+  "tags": "set",
+  "playlist": "added"
+ },
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b35633c14c424d2700f6ea3",
+  "scheduled_at": "2026-12-31T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ }
 }
