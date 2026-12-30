@@ -50,7 +50,11 @@
   "tags": "set",
   "playlist": "added"
  },
- "facebook": {},
+ "facebook": {
+  "post_id": "2190380491571614",
+  "posted_at": "2026-12-30T17:03:25Z",
+  "cover": "auto"
+ },
  "instagram": {},
  "tiktok": {
   "status": "scheduled",
