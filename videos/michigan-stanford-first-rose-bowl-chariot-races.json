@@ -45,10 +45,27 @@
  "social_video": "michigan-stanford-first-rose-bowl-chariot-races_social.mp4",
  "thumb": "michigan-stanford-first-rose-bowl-chariot-races_thumb.jpg",
  "source": "topic test",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "via": "zapier upload, short call first, then full details",
+  "id": "IRriQxMpfFU",
+  "url": "https://youtube.com/shorts/IRriQxMpfFU",
+  "studio": "https://studio.youtube.com/video/IRriQxMpfFU/edit",
+  "publishAt": "2027-01-01T17:00:00Z",
+  "thumbnail": "set",
+  "tags": "set",
+  "playlist": "added"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b36ba8e80f3c2683b010c73",
+  "scheduled_at": "2027-01-01T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ },
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
