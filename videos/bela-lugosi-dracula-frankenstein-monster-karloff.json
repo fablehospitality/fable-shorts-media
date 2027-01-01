@@ -45,10 +45,27 @@
  "social_video": "bela-lugosi-dracula-frankenstein-monster-karloff_social.mp4",
  "thumb": "bela-lugosi-dracula-frankenstein-monster-karloff_thumb.jpg",
  "source": "topic test",
- "youtube": {},
+ "youtube": {
+  "status": "scheduled",
+  "route": "zapier",
+  "via": "zapier upload, short call first, then full details",
+  "id": "lZ5iaAyCmXs",
+  "url": "https://youtube.com/shorts/lZ5iaAyCmXs",
+  "studio": "https://studio.youtube.com/video/lZ5iaAyCmXs/edit",
+  "publishAt": "2027-01-02T17:00:00Z",
+  "thumbnail": "set",
+  "tags": "set",
+  "playlist": "added"
+ },
  "facebook": {},
  "instagram": {},
- "tiktok": {},
+ "tiktok": {
+  "status": "scheduled",
+  "via": "buffer",
+  "buffer_post_id": "6b38028405c308276d0877c2",
+  "scheduled_at": "2027-01-02T17:00:00Z",
+  "note": "auto cover (frame 0)"
+ },
  "x": {
   "status": "skipped",
   "note": "X is off since 2026-12-01"
