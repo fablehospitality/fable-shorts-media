@@ -52,5 +52,11 @@
   "angle": "the lease, the water and the uncashed rent checks",
   "note": "picked from Google Trends RSS, Google News and web search; trend scout not run"
  },
- "youtube": {}
+ "youtube": {
+  "id": "eFq6MrUrEkQ",
+  "url": "https://youtu.be/eFq6MrUrEkQ",
+  "studio": "https://studio.youtube.com/video/eFq6MrUrEkQ/edit",
+  "publishAt": "2027-01-02T19:00:00Z",
+  "thumbnail": "set"
+ }
 }
